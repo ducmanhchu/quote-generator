@@ -1,0 +1,23 @@
+@import url("https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900");
+
+:root {
+	font-family: "Bodoni Moda", sans-serif;
+	line-height: 1.5;
+	font-weight: 400;
+
+	color: #f2e4e4;
+	background-color: #bc0301;
+	box-sizing: border-box;
+
+	text-rendering: optimizeLegibility;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+body {
+	margin: 0;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	min-height: 100vh;
+}
